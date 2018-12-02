@@ -8,7 +8,7 @@ With Brick/Ui you will be able to generate html tags objects .
     use Brick\Ui\{SubmitButton,TextInput,Form};
 
         $nameInput = new TextInput();
-        $nameInput ->setAttribute("placeholder","input text");
+        $nameInput ->setAttribute("placeholder","name");
         $form = new Form();
         $form ->addCssClass("formclass");
         $form->addElement($nameInput );
